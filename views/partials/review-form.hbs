@@ -1,0 +1,33 @@
+<section class="review-form-section">
+  <div class="review-form-card">
+    <h2>share your review</h2>
+
+<p>
+  Tell us about your experience with Luxor Revealed. Your comments will be
+  reviewed before they are added to the site.
+</p>
+
+<form class="review-submit-form" action="/reviews" method="POST">
+  <label for="reviewName">name</label>
+  <input type="text" id="reviewName" name="name" required>
+
+  <label for="reviewDate">travel date</label>
+  <input type="text" id="reviewDate" name="travelDate">
+
+  <label for="reviewRating">scarab rating</label>
+  <select id="reviewRating" name="rating">
+    <option value="5">5 scarabs</option>
+    <option value="4">4 scarabs</option>
+    <option value="3">3 scarabs</option>
+    <option value="2">2 scarabs</option>
+    <option value="1">1 scarab</option>
+  </select>
+
+  <label for="reviewMessage">your review</label>
+  <textarea id="reviewMessage" name="message" rows="6" required></textarea>
+
+  <button type="submit">submit review</button>
+</form>
+
+  </div>
+</section>

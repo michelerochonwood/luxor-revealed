@@ -1,0 +1,235 @@
+{{> header}}
+
+<main class="excursion-forms-page">
+
+  <section class="excursion-form-section">
+
+<div class="excursion-form-wrap">
+
+  <form class="excursion-form excursion-quick-form" action="/forms/quick" method="POST">
+
+    <h1>plan your excursion</h1>
+
+    <p class="excursion-form-intro">
+      Send a quick message and Luxor Revealed will contact you with suggested excursion options.
+    </p>
+
+    <label for="quickName">name</label>
+    <input type="text" id="quickName" name="name" required>
+
+    <label for="quickEmail">email address</label>
+    <input type="email" id="quickEmail" name="email" required>
+
+    <label for="quickPhone">phone or WhatsApp number while in Egypt</label>
+    <input type="text" id="quickPhone" name="phone">
+
+    <label for="quickMessage">what would you like to see or do?</label>
+    <textarea id="quickMessage" name="message" rows="5"></textarea>
+
+    <button type="submit">submit</button>
+
+  </form>
+
+  <form class="excursion-form excursion-questionnaire-form" action="/forms/questionnaire" method="POST">
+
+    <h2>custom excursion questionnaire</h2>
+
+    <label for="customName">name</label>
+    <input type="text" id="customName" name="name" required>
+
+    <label for="customEmail">email address</label>
+    <input type="email" id="customEmail" name="email" required>
+
+    <label for="customPhone">phone or WhatsApp number while in Egypt</label>
+    <input type="text" id="customPhone" name="phone">
+
+    <label for="customStay">where I’m staying while in Egypt</label>
+    <input type="text" id="customStay" name="staying">
+
+    <p class="excursion-form-note">
+      Once you submit this questionnaire, Luxor Revealed will contact you with some suggested excursion packages.
+      We will provide options based on the preferences you’ve identified below. You can select your chosen tour
+      right there in the email message!
+    </p>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>ancient sites</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="ancientSites[]" value="Ancient sites are not my thing">
+          <span>ancient sites are not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="ancientSites[]" value="The Temple of Karnak"><span>the temple of karnak</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="The Valley of the Kings"><span>the valley of the kings</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Edfu Temple"><span>edfu temple</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Esna Temple"><span>esna temple</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Luxor Temple"><span>luxor temple</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="The Temple of Hatshepsut"><span>the temple of hatshepsut</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Medinet Habu Temple"><span>medinet habu temple</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Kom Ombo Temple"><span>kom ombo temple</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Abydos"><span>abydos</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Dendera"><span>dendera</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Valley of the Queens"><span>valley of the queens</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Valley of the Nobles"><span>valley of the nobles</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Temple of Isis"><span>temple of isis</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Colossi of Memnon"><span>colossi of memnon</span></label>
+        <label><input type="checkbox" name="ancientSites[]" value="Avenue of the Sphinxes"><span>avenue of the sphinxes</span></label>
+      </div>
+    </div>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>adventure</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="adventure[]" value="Adventure is not my thing">
+          <span>adventure is not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="adventure[]" value="Boating"><span>boating</span></label>
+        <label><input type="checkbox" name="adventure[]" value="Camel rides"><span>camel rides</span></label>
+        <label><input type="checkbox" name="adventure[]" value="Horses"><span>horses</span></label>
+        <label><input type="checkbox" name="adventure[]" value="Photography and videography"><span>photography and videography</span></label>
+        <label><input type="checkbox" name="adventure[]" value="Exploring"><span>exploring</span></label>
+        <label><input type="checkbox" name="adventure[]" value="Hot air balloon rides"><span>hot air balloon rides</span></label>
+        <label><input type="checkbox" name="adventure[]" value="Guided village visits"><span>guided village visits</span></label>
+      </div>
+    </div>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>history</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="history[]" value="History is not my thing">
+          <span>history is not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="history[]" value="Ancient myths"><span>ancient myths</span></label>
+        <label><input type="checkbox" name="history[]" value="20th century"><span>20th century</span></label>
+        <label><input type="checkbox" name="history[]" value="Things invented in Ancient Egypt"><span>things invented in Ancient Egypt</span></label>
+        <label><input type="checkbox" name="history[]" value="Dynasties, empires, and pharaohs"><span>dynasties, empires, and pharaohs</span></label>
+        <label><input type="checkbox" name="history[]" value="Military history"><span>military history</span></label>
+        <label><input type="checkbox" name="history[]" value="Archaeology"><span>archaeology</span></label>
+        <label><input type="checkbox" name="history[]" value="Art and cultural history"><span>art and cultural history</span></label>
+      </div>
+    </div>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>cuisine</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="cuisine[]" value="Cuisine is not my thing">
+          <span>cuisine is not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="cuisine[]" value="Traditional Egyptian dishes"><span>traditional Egyptian dishes</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Fine dining with a local twist"><span>fine dining with a local twist</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Local food markets"><span>local food markets</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Chai, tea houses, cafes"><span>chai, tea houses, cafes</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Street food"><span>street food</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Cooking classes with Egyptian chefs"><span>cooking classes with Egyptian chefs</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Dining on the Nile"><span>dining on the Nile</span></label>
+        <label><input type="checkbox" name="cuisine[]" value="Bakeries, sweets and desserts"><span>bakeries, sweets and desserts</span></label>
+      </div>
+    </div>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>spirituality</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="spirituality[]" value="Spirituality is not my thing">
+          <span>spirituality is not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="spirituality[]" value="Sacred temples and sites"><span>sacred temples and sites</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Guided meditation"><span>guided meditation</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Quiet reflection in historic settings"><span>quiet reflection in historic settings</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Sunrise or sunset experiences"><span>sunrise or sunset experiences</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Temple yoga"><span>temple yoga</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Coptic sites"><span>coptic sites</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Exploring symbolism and mythology"><span>exploring symbolism and mythology</span></label>
+        <label><input type="checkbox" name="spirituality[]" value="Pilgrimage style journeys"><span>pilgrimage style journeys</span></label>
+      </div>
+    </div>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>shopping</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="shopping[]" value="Shopping is not my thing">
+          <span>shopping is not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="shopping[]" value="Local bazaars and souks"><span>local bazaars and souks</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Hand-made crafts"><span>hand-made crafts</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Traditional clothing"><span>traditional clothing</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Pure essences"><span>pure essences</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Jewelry and traditional accessories"><span>jewelry and traditional accessories</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Textiles, scarves and fabrics"><span>textiles, scarves and fabrics</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Spices and local foods"><span>spices and local foods</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Papyrus and souvenirs"><span>papyrus and souvenirs</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Antiques and artifacts"><span>antiques and artifacts</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Art galleries"><span>art galleries</span></label>
+        <label><input type="checkbox" name="shopping[]" value="Custom or made-to-order items"><span>custom or made-to-order items</span></label>
+        <label><input type="checkbox" name="shopping[]" value="High-end boutiques and galleries"><span>high-end boutiques and galleries</span></label>
+      </div>
+    </div>
+
+    <div class="questionnaire-group">
+      <div class="questionnaire-heading-row">
+        <h3>the Nile</h3>
+        <label class="checkbox-label">
+          <input type="checkbox" name="nile[]" value="The Nile is not my thing">
+          <span>the Nile is not my thing</span>
+        </label>
+      </div>
+
+      <p class="questionnaire-subheading">I want to experience:</p>
+
+      <div class="checkbox-grid">
+        <label><input type="checkbox" name="nile[]" value="Felucca sailing"><span>felucca sailing</span></label>
+        <label><input type="checkbox" name="nile[]" value="Sunset or sunrise cruises"><span>sunset or sunrise cruises</span></label>
+        <label><input type="checkbox" name="nile[]" value="Riverbank cultural experiences"><span>riverbank cultural experiences</span></label>
+        <label><input type="checkbox" name="nile[]" value="Photography along the Nile"><span>photography along the Nile</span></label>
+        <label><input type="checkbox" name="nile[]" value="Private boat tours"><span>private boat tours</span></label>
+        <label><input type="checkbox" name="nile[]" value="Multi-day Nile cruises"><span>multi-day Nile cruises</span></label>
+        <label><input type="checkbox" name="nile[]" value="Exploring symbolism and mythology"><span>exploring symbolism and mythology</span></label>
+        <label><input type="checkbox" name="nile[]" value="Visiting islands and riverside villages"><span>visiting islands and riverside villages</span></label>
+      </div>
+    </div>
+
+    <button type="submit">submit</button>
+
+  </form>
+
+</div>
+
+  </section>
+
+{{> footer}}
+
+</main>
